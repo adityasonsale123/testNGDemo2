@@ -1,0 +1,17 @@
+# Maven target folder
+/target/
+
+# IDE files
+*.iml
+.idea/
+*.class
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Resources (exclude if you don’t want them in Git)
+src/main/resources/
